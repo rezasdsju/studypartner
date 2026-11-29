@@ -1,0 +1,116 @@
+# dependencies
+node_modules/
+**/node_modules/
+.pnp/
+.pnp.js
+.npm/
+.yarn/
+.pnpm-store/
+
+# builds and generated output
+.next/
+**/.next/
+out/
+dist/
+**/dist/
+build/
+**/build/
+*.tsbuildinfo
+
+# environment and secrets
+.env
+.env.*
+*.env
+*.env.*
+**/.env
+**/.env.*
+**/*.env
+**/*.env.*
+!.env.example
+!.env.template
+!**/.env.example
+!**/.env.template
+
+# credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.der
+.npmrc
+**/.npmrc
+credentials/
+**/credentials/
+secrets/
+**/secrets/
+
+# authentication and session data
+.auth/
+**/.auth/
+.sessions/
+**/.sessions/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+**/logs/
+*.log
+
+# testing and reports
+coverage/
+**/coverage/
+.nyc_output/
+test-results/
+playwright-report/
+blob-report/
+
+# local databases and exports
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+mongod.lock
+dump/
+**/dump/
+
+# local uploads and caches
+uploads/
+**/uploads/
+tmp/
+**/tmp/
+.cache/
+**/.cache/
+.turbo/
+**/.turbo/
+
+# editor and operating system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# deployment and infrastructure state
+.vercel
+.firebase/
+.serverless/
+.wrangler/
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# miscellaneous
+next-env.d.ts
