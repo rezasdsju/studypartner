@@ -114,3 +114,5 @@ terraform.tfstate.*
 
 # miscellaneous
 next-env.d.ts
+
+.env.example
